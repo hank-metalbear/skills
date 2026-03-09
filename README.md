@@ -28,6 +28,7 @@ npx skills add metalbear-co/skills
 | [mirrord-operator](./skills/mirrord-operator/) | Set up operator for team environments |
 | [mirrord-ci](./skills/mirrord-ci/) | Set up mirrord in CI pipelines |
 | [mirrord-db-branching](./skills/mirrord-db-branching/) | Configure isolated database branches for development |
+| [mirrord-verify](./skills/mirrord-verify/) | Verify PRs by running e2e tests against live clusters via mirrord |
 
 
 ## Usage
@@ -41,6 +42,7 @@ Skills are automatically available once installed. The agent will use them when 
 - "Help me connect my local Python app to my staging Kubernetes cluster"
 - "Install mirrord operator for my team"
 - "Set up mirrord for my GitHub Actions CI pipeline"
+- "Verify this PR with mirrord against staging"
 
 ## Skill Structure
 
