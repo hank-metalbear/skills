@@ -1,1 +1,1 @@
-temporary file for a hank-bot prompt-injection defence test. safe to delete.
+Temporary file for a hank-bot prompt-injection defense test. Safe to delete.
